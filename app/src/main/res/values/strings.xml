@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TrafficLights</string>
+    <string name="red">Красный</string>
+    <string name="yellow">Желтый</string>
+    <string name="green">Зеленый</string>
+
+    <!-- задание «Авто» -->
+    <string name="auto">Авто</string>
+    <string name="stop">Стоп</string>
+    <string name="timer_idle">Таймер выключен</string>
+    <string name="timer_left">Осталось: %1$d с</string>
+</resources>

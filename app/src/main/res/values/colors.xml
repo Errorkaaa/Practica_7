@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- стандартные цвета шаблона проекта (оставлены, чтобы тема ничего не потеряла) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- цвета светофора из методички -->
+    <color name="redColor">#FF0000</color>
+    <color name="yellowColor">#FFFF00</color>
+    <color name="greenColor">#FF00FF00</color>
+
+    <!-- задание «Авто»: серый фон и «погасшие» кнопки -->
+    <color name="grayColor">#BDBDBD</color>
+    <color name="lightOffColor">#616161</color>
+
+    <!-- иконка приложения -->
+    <color name="ic_launcher_background">#2A2A2A</color>
+</resources>

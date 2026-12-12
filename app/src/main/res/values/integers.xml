@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- длительность одного цвета в авторежиме, секунд (по заданию 1 минута; для проверки можно поставить 5) -->
+    <integer name="phase_seconds">60</integer>
+    <!-- как часто обновлять надпись таймера, миллисекунд -->
+    <integer name="tick_millis">1000</integer>
+</resources>

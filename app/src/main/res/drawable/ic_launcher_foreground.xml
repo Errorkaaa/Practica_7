@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- корпус светофора -->
+    <path
+        android:fillColor="#FF555555"
+        android:pathData="M44,24h20a6,6 0 0 1 6,6v48a6,6 0 0 1 -6,6h-20a6,6 0 0 1 -6,-6v-48a6,6 0 0 1 6,-6z" />
+    <!-- красный -->
+    <path
+        android:fillColor="#FFFF0000"
+        android:pathData="M47,37a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <!-- жёлтый -->
+    <path
+        android:fillColor="#FFFFFF00"
+        android:pathData="M47,54a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+    <!-- зелёный -->
+    <path
+        android:fillColor="#FF00FF00"
+        android:pathData="M47,71a7,7 0 1,0 14,0a7,7 0 1,0 -14,0" />
+</vector>
